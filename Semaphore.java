@@ -6,7 +6,7 @@ import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.AtomicLong;
 import java.util.concurrent.locks.LockSupport;
 
-public class SemaphoreWorkshopV3 {
+public class Semaphore {
 
     private static final class Waiter { // ожидающий
         final Thread thread;
